@@ -1,0 +1,30 @@
+{
+ "name": "淡江人生模擬器 Tamkang Life Simulator",
+ "short_name": "淡江人生",
+ "description": "在真實的淡江大學淡水校園過一學期：上課、打工、社團、戀愛、打架、上法院……（遊戲虛構）",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#120c1e",
+ "theme_color": "#120c1e",
+ "lang": "zh-Hant-TW",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
